@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-layer-5: layer 5 component model.
 //!
 //! Real implementation: layers, events, validation, deterministic storage.
