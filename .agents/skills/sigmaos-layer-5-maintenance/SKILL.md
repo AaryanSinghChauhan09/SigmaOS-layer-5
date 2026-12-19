@@ -1,6 +1,6 @@
 ---
 name: sigmaos-layer-5-maintenance
-description: Maintain SigmaOS-layer-5 (sigmaos): OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting
+description: "Maintain SigmaOS-layer-5 (sigmaos): OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting"
 ---
 
 # SigmaOS-layer-5 Maintenance & Parity Skill
