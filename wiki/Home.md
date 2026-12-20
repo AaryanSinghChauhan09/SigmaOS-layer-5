@@ -1,6 +1,6 @@
 # SigmaOS-layer-5
 
-SigmaOS sigmaos-layer-5 component
+OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting.
 
 ## Overview
 
