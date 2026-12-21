@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-layer-5
 - **Description:** OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting
-- **Implementation:** Rust crate — 2 source file(s), ~243 LOC
+- **Implementation:** Rust — 2 source file(s), ~243 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 2
 - **Last commit:** docs: sync generated status/readme from fleet state (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 
