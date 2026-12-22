@@ -6,7 +6,7 @@ OSI layer 5 (session): session lifecycle state machine with validated transition
 
 SigmaOS-layer-5 is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `layer-5`, `sigmaos-layer-5`
 
 **Depends on:** (none)
 
