@@ -2,9 +2,9 @@
 
 - **Description:** OSI layer 5 (session): session lifecycle state machine with validated transitions and byte accounting
 - **Kind:** component
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~243 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `layer-5`, `sigmaos-layer-5`
 
 ## Quick start
